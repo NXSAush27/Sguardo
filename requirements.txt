@@ -1,0 +1,4 @@
+pygame>=2.5.0
+moderngl>=5.10.0
+numpy>=1.24
+Pillow>=10.0      # solo per gli script di test in tools/ e lo smoke test
