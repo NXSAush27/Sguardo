@@ -30,14 +30,6 @@ python main.py            # --fullscreen per lo schermo intero
 ```
 Richiede OpenGL 3.3 e Python 3.10+. Il salvataggio automatico è in `~/.sguardo/save.json` (a inizio capitolo).
 
-## Build per itch.io
-```
-pip install pyinstaller
-python build.py           # crea Sguardo-<os>.zip
-```
-PyInstaller non compila in cross-platform: per Windows/macOS/Linux usa il workflow `.github/workflows/build.yml`
-(si avvia con un tag `v*` o a mano da GitHub Actions). Vedi `ITCH_PAGE.md` per testi e impostazioni della pagina.
-
 ## Struttura
 - `sguardo/render.py, shaders.py` motore: ogni glifo è un punto 3D con LOD, visibilità a raymarching, luci e post-effetti
 - `sguardo/world.py, levelgen.py` geometria a glifi e generatore (stanze, porte, chiavi sempre raggiungibili)
